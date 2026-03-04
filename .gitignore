@@ -1,0 +1,6 @@
+.env
+career_agent.db
+*.db
+__pycache__/
+*.pyc
+.vscode/
